@@ -1,13 +1,17 @@
-public class OopsBannerApp {
-     public static void main(String[] args) {
+public class OOPS {
+    public static void main(String[] args) {
 
-        System.out.println(" *****    *****    *****    ***** ");
-        System.out.println("*     *  *     *  *     *  *     *");
-        System.out.println("*     *  *     *  *     *  *      ");
-        System.out.println("*     *  *     *  *****    *****  ");
-        System.out.println("*     *  *     *  *             * ");
-        System.out.println("*     *  *     *  *             * ");
-        System.out.println(" *****    *****    *       *****  ");
+        String output = String.join("\n",
+            " *****    *****    *****    ***** ",
+            "*     *  *     *  *     *  *     *",
+            "*     *  *     *  *     *  *      ",
+            "*     *  *     *  *****    *****  ",
+            "*     *  *     *  *             * ",
+            "*     *  *     *  *             * ",
+            " *****    *****    *       *****  "
+        );
+
+        System.out.println(output);
 
     }
 }
