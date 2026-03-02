@@ -11,6 +11,8 @@ public class OopsBannerApp{
             " *****    *****    *       *****  "
         };
 
-        System.out.println(String.join("\n", lines));
+        for(String line:lines){
+            System.out.println(line);
+            }
     }
 }
