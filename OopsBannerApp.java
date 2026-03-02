@@ -1,7 +1,7 @@
-public class OopsBannerApp {
+public class OopsBannerApp{
     public static void main(String[] args) {
 
-        String output = String.join("\n",
+        String[] lines = {
             " *****    *****    *****    ***** ",
             "*     *  *     *  *     *  *     *",
             "*     *  *     *  *     *  *      ",
@@ -9,9 +9,8 @@ public class OopsBannerApp {
             "*     *  *     *  *             * ",
             "*     *  *     *  *             * ",
             " *****    *****    *       *****  "
-        );
+        };
 
-        System.out.println(output);
-
+        System.out.println(String.join("\n", lines));
     }
 }
